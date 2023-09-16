@@ -2,7 +2,7 @@ Welcome to the Raven wiki!
 
 # Structure
 
-This wiki contains everything you need to know about Raven. It's divided into three major sections: Projects, Contributing, Coding, and Internals.
+This wiki contains everything you need to know about Raven. It's divided into four major sections: Projects, Contributing, Coding, and Internals.
 
 Projects - The various projects being developed to make Raven more usable as a language.
 
