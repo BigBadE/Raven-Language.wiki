@@ -1,32 +1,32 @@
 Here are the main projects being developed
 
-# Core Group
+# Core
 
-The core group works on the base compiler of Raven, fixing issues with the language itself and adding new features.
+The core is the base compiler of Raven (written in Rust), most work is fixing issues with the language itself and adding new features.
 
-This group's work is in the [language folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/language)
+This is in the [language folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/language)
 
-# Magpie Group
+# Magpie
 
-The magpie group works on Raven's build tool, dependency manager, and version control.
+Magpie is Raven's build tool, dependency manager, and version control. It is currently lacking most functionality.
 
-This group's work is in the [tools/magpie folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/tools/magpie)
+This is in the [tools/magpie folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/tools/magpie)
 
-# IDE Extensions / Raven Language Server Group
+# IDE Extensions / Raven Language Server
 
-This group works on providing support to various IDEs such as VSCode and implementing features like syntax highlighting.
+This provides support to various IDEs such as VSCode and implementing features like syntax highlighting. It's a mix of Rust (Raven Language Server), NodeJS (VSCode), and Java (IntelliJ)
 
-This group's work is in the [tools/ide-plugins folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/tools/ide-plugins)
+This is in the [tools/ide-plugins folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/tools/ide-plugins)
 
 # Web Group
 
-This group develops the main page for Raven.
+This is the main page for Raven.
 
-This group's source is in the [website folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/website)
-This group's website is on the [gh-pages branch of the base repository](https://github.com/BigBadE/Raven-Language/tree/gh-pages)
+The source is in the [website folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/website)
+The website is on the [gh-pages branch of the base repository](https://github.com/BigBadE/Raven-Language/tree/gh-pages)
 
-# Standard Group
+# Standard Library
 
-This group creates the standard library of Raven for every platform it supports.
+This is the standard library of Raven for every platform it supports. It's divided into a platform-specific std, and a universal std, which calls the platform std.
 
-This group's work is in the [lib folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/lib)
+This is in the [lib folder of the base repository](https://github.com/BigBadE/Raven-Language/tree/master/lib/std)
